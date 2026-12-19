@@ -1,0 +1,82 @@
+{
+  "username": "Melvyn-Bariou",
+  "greeting": "Hi there 👋 I'm",
+  "name": "MELVYN",
+  "fullName": "Melvyn Bariou",
+  "role": "Cybersecurity & data science apprentice",
+  "location": "France",
+  "about": [
+    { "message": "learning everything around cybersecurity and AI", "date": "today" },
+    { "message": "immotrack: FastAPI backend, tested and containerised with Podman", "date": "Sep 2026" },
+    { "message": "zombies, inodes and shared memory: Linux internals in C", "date": "Sep 2026" },
+    { "message": "query builder demo in Symfony, no SQL needed", "date": "Jun 2026" },
+    { "message": "apprentice developer at Assurance Maladie du Morbihan", "date": "2024" },
+    { "message": "init: computer science at IUT de Vannes", "date": "2023" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "C", "icon": "c" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Git", "icon": "git" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Symfony", "icon": "symfony" },
+    { "name": "Vue.js", "icon": "vuedotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Neo4j", "icon": "neo4j" },
+    { "name": "Docker", "icon": "docker" }
+  ],
+  "projects": [
+    {
+      "name": "immotrack",
+      "url": "https://github.com/Melvyn-Bariou/immotrack",
+      "description": "Track real estate: price, area, city, status and price per square metre.",
+      "language": "Python",
+      "tags": ["FastAPI", "PostgreSQL", "Podman"]
+    },
+    {
+      "name": "os-et-virtualisation-ensibs",
+      "url": "https://github.com/Melvyn-Bariou/os-et-virtualisation-ensibs",
+      "description": "Linux experiments: zombie processes, inodes and shared memory corruption.",
+      "language": "C",
+      "tags": ["Linux", "processes", "IPC"]
+    },
+    {
+      "name": "StegaProjet",
+      "url": "https://github.com/Melvyn-Bariou/StegaProjet",
+      "description": "Steganography app that hides text messages inside images.",
+      "language": "Python",
+      "tags": ["steganography", "Tkinter"]
+    },
+    {
+      "name": "poc-module-requetage",
+      "url": "https://github.com/Melvyn-Bariou/poc-module-requetage",
+      "description": "Build complex data queries with filters and joins, without writing SQL.",
+      "language": "PHP",
+      "tags": ["Symfony", "Doctrine"]
+    }
+  ],
+  "links": [
+    { "label": "Portfolio", "icon": "globe", "url": "https://melvyn-bariou.vercel.app/" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/Melvyn-Bariou" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/melvyn-bariou/" },
+    { "label": "GitLab", "icon": "gitlab", "url": "https://gitlab.com/Melvyn_Bariou" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FFFFFF", "border": "#D1D9E0", "text": "#1F2328", "muted": "#59636E", "accent": "#D9631E",
+      "squares": ["#EFF2F5", "#F9D3B8", "#F0A878", "#E5834A", "#D9631E"],
+      "languages": ["#D9631E", "#EC9A66", "#F5C6A5", "#59636E", "#9AA4AE", "#D1D9E0"]
+    },
+    "dark": {
+      "card": "#0D1117", "border": "#30363D", "text": "#E6EDF3", "muted": "#9198A1", "accent": "#E8813A",
+      "squares": ["#1A2028", "#4A2E1E", "#8A4C25", "#B9652D", "#E8813A"],
+      "languages": ["#E8813A", "#B0622E", "#6E4126", "#9198A1", "#5C646D", "#363D46"]
+    }
+  }
+}
