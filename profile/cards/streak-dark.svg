@@ -128,7 +128,7 @@ text{font-family:JBM,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace,'Apple
 
 <rect x="908.1" y="128" width="14" height="14" rx="2.8" fill="#1A2028" /><rect x="908.1" y="145.1" width="14" height="14" rx="2.8" fill="#1A2028" /><rect x="908.1" y="162.2" width="14" height="14" rx="2.8" fill="#1A2028" /><rect x="908.1" y="179.3" width="14" height="14" rx="2.8" fill="#1A2028" /><rect x="908.1" y="196.4" width="14" height="14" rx="2.8" fill="#1A2028" /><rect x="908.1" y="213.5" width="14" height="14" rx="2.8" fill="#1A2028" /><rect x="908.1" y="230.6" width="14" height="14" rx="2.8" fill="#1A2028" />
 <rect x="908.1" y="230.6" width="14" height="14" rx="2.8" fill="#4A2E1E" class="a" style="animation-delay:0.77s"/>
-<rect x="925.2" y="128" width="14" height="14" rx="2.8" fill="#1A2028" /><rect x="925.2" y="145.1" width="14" height="14" rx="2.8" fill="#1A2028" /><rect x="925.2" y="162.2" width="14" height="14" rx="2.8" fill="#1A2028" />
+<rect x="925.2" y="128" width="14" height="14" rx="2.8" fill="#1A2028" /><rect x="925.2" y="145.1" width="14" height="14" rx="2.8" fill="#1A2028" /><rect x="925.2" y="162.2" width="14" height="14" rx="2.8" fill="#1A2028" /><rect x="925.2" y="179.3" width="14" height="14" rx="2.8" fill="#1A2028" />
 
 <rect x="736.1" y="229.6" width="16" height="16" rx="4" fill="#E8813A" stroke="#E6EDF3" stroke-width="2" class="a" style="animation-delay:1s"/>
 <rect x="753.2" y="127" width="16" height="16" rx="4" fill="#E8813A" stroke="#E6EDF3" stroke-width="2" class="a" style="animation-delay:1.2s"/>
