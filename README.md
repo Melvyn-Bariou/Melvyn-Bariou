@@ -2,7 +2,7 @@
 
 # Cybersecurity & data science apprentice
 
-![Dot-matrix screenshots of DefIUT, Air Network and a Symfony query builder, above the name Melvyn Bariou in pixel letters around a Breton lighthouse drawn in ASCII, and a daily chart of 167 GitHub contributions over the last 12 months.](./profile/cards/sheet.webp)
+![Dot-matrix screenshots of DefIUT, Air Network and a Symfony query builder, above the name Melvyn Bariou in pixel letters around a Breton lighthouse drawn in ASCII, and a daily chart of 168 GitHub contributions over the last 12 months.](./profile/cards/sheet.webp)
 
 ## Build, understand, secure.
 
