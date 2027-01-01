@@ -12,4 +12,4 @@ Recent work: [immotrack](https://github.com/Melvyn-Bariou/immotrack) (FastAPI, P
 
 [Website](https://melvyn-bariou.vercel.app/en/) · [Blog](https://melvyn-bariou.vercel.app/en/blog/) · [LinkedIn](https://www.linkedin.com/in/melvyn-bariou/) · [GitLab](https://gitlab.com/Melvyn_Bariou)
 
-<sub>Chart through Dec 31, 2026, refreshed every day by a GitHub Action.</sub>
+<sub>Chart through Jan 1, 2027, refreshed every day by a GitHub Action.</sub>
